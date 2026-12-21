@@ -1,0 +1,22 @@
+﻿# Veri analizi
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+
+# Makine öğrenmesi
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+joblib==1.6.0
+
+# Görselleştirme
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Kullanıcı arayüzü
+streamlit==1.68.0
+
+# Jupyter
+ipykernel==7.4.0
+
+# Test
+pytest==9.2.0

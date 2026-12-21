@@ -1,0 +1,30 @@
+# Python önbellekleri
+__pycache__/
+*.py[cod]
+
+# Sanal ortam
+.venv/
+venv/
+
+# Jupyter geçici dosyaları
+.ipynb_checkpoints/
+
+# Test önbelleği
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ham ve işlenmiş veri dosyaları
+/data/raw/
+/data/processed/
+
+# Eğitilmiş modeller
+*.joblib
+*.pkl
+
+# Geçici log dosyaları
+*.log
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
