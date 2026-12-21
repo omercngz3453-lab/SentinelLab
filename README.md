@@ -470,3 +470,7 @@ Veri setini kullanan kişiler, veri sağlayıcısının belirttiği kullanım ko
 *Network Intrusion Detection and Traffic Behaviour Analysis*
 
 </div>
+
+## Application Preview
+
+![SentinelLab Application](docs/figures/app_screenshot.png)
